@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Discover workshops and activities happening on campus.">
+  <title>Campus Events — Find your next thing</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#" aria-label="Campus Events home">
+      <span class="brand-mark" aria-hidden="true">✳</span>
+      <span>campus<span class="brand-light">.events</span></span>
+    </a>
+    <span class="header-note"><span class="live-dot"></span> Your campus, happening now</span>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div class="eyebrow"><span class="eyebrow-line"></span> DISCOVER • LEARN • CONNECT</div>
+      <h1>Find your next<br><span>campus moment.</span></h1>
+      <p class="hero-copy">Workshops, creative sessions and campus clubs — all in one place. Pick something that sparks your curiosity.</p>
+      <div class="hero-meta">
+        <span><strong id="event-count">6</strong> events to explore</span>
+        <span class="meta-separator">·</span>
+        <span>January 2027</span>
+      </div>
+    </section>
+
+    <section class="events-section" aria-labelledby="events-heading">
+      <div class="section-heading">
+        <div>
+          <p class="section-kicker">THE CAMPUS CALENDAR</p>
+          <h2 id="events-heading">Upcoming events<span class="heading-period">.</span></h2>
+        </div>
+        <span class="section-side-note">Make time for something new ↗</span>
+      </div>
+
+      <div class="toolbar">
+        <label class="search-wrap" for="search-input">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="m16 16 4 4"></path></svg>
+          <input id="search-input" type="search" placeholder="Search events..." autocomplete="off">
+          <kbd>⌘ K</kbd>
+        </label>
+        <div class="filters" role="group" aria-label="Filter events by category">
+          <button class="filter-btn active" data-category="All" aria-pressed="true">All <span>06</span></button>
+          <button class="filter-btn" data-category="Coding" aria-pressed="false">Coding</button>
+          <button class="filter-btn" data-category="Design" aria-pressed="false">Design</button>
+          <button class="filter-btn" data-category="Clubs" aria-pressed="false">Clubs</button>
+        </div>
+      </div>
+
+      <div id="event-grid" class="event-grid" aria-live="polite"></div>
+      <div id="empty-state" class="empty-state" hidden>
+        <div class="empty-icon">⌕</div>
+        <h3>No events found</h3>
+        <p>Try a different search or choose another category.</p>
+        <button id="clear-filters" class="text-button">Clear all filters <span>→</span></button>
+      </div>
+    </section>
+
+    <section class="bottom-note">
+      <span class="note-icon">✳</span>
+      <p><strong>Good things happen when you show up.</strong><br>Save your seat and we'll see you there.</p>
+      <span class="note-decoration" aria-hidden="true">✦</span>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <span>© 2026 campus.events</span>
+    <span>Made for curious minds <span class="footer-heart">♥</span></span>
+  </footer>
+</body>
+</html>

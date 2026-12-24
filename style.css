@@ -1,0 +1,123 @@
+:root {
+  --ink: #20251f;
+  --muted: #777d73;
+  --paper: #f8f8f3;
+  --card: #fff;
+  --line: #e8e9e1;
+  --green: #315b43;
+  --green-dark: #244632;
+  --lime: #d8f078;
+  --orange: #e68b5b;
+  --shadow: 0 12px 35px rgba(35, 48, 36, .055);
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0; background: var(--paper); color: var(--ink);
+  font-family: "DM Sans", sans-serif; -webkit-font-smoothing: antialiased;
+}
+button, input { font: inherit; }
+button { cursor: pointer; }
+.site-header {
+  height: 76px; padding: 0 max(5.5vw, calc((100vw - 1160px)/2));
+  display: flex; align-items: center; justify-content: space-between;
+  border-bottom: 1px solid rgba(40,55,40,.08); background: rgba(248,248,243,.88);
+}
+.brand { display:flex; gap:10px; align-items:center; color:var(--ink); text-decoration:none; font-family:"Space Grotesk",sans-serif; font-weight:700; font-size:20px; letter-spacing:-.8px; }
+.brand-mark { width:29px; height:29px; display:grid; place-items:center; background:var(--lime); color:var(--green); border-radius:9px; font-size:22px; }
+.brand-light { color:var(--muted); font-weight:500; }
+.header-note { color:var(--muted); font-size:12px; display:flex; align-items:center; gap:9px; }
+.live-dot { width:7px; height:7px; border-radius:50%; background:#78a75c; box-shadow:0 0 0 4px #e8f0dc; }
+.container { width:min(1100px, 89%); margin:0 auto; }
+.hero { padding:82px 0 65px; position:relative; }
+.eyebrow,.section-kicker { color:var(--green); font-size:10px; font-weight:700; letter-spacing:1.8px; }
+.eyebrow { display:flex; align-items:center; gap:10px; }
+.eyebrow-line { width:25px; height:1px; background:var(--orange); }
+h1,h2,h3,p { margin-top:0; }
+h1 { font:700 clamp(48px, 7vw, 76px)/.99 "Space Grotesk",sans-serif; letter-spacing:-4.5px; margin:22px 0 20px; }
+h1 span { color:var(--green); }
+.hero-copy { max-width:475px; color:var(--muted); font-size:15px; line-height:1.8; margin-bottom:26px; }
+.hero-meta { color:var(--muted); font-size:12px; display:flex; gap:12px; align-items:center; }
+.hero-meta strong { color:var(--ink); font-size:14px; }
+.meta-separator { color:var(--orange); font-size:18px; }
+.events-section { padding:30px 0 78px; border-top:1px solid var(--line); }
+.section-heading { display:flex; justify-content:space-between; align-items:end; margin-bottom:28px; }
+.section-kicker { font-size:9px; margin-bottom:9px; }
+h2 { font:600 32px/1.1 "Space Grotesk",sans-serif; letter-spacing:-1.2px; margin:0; }
+.heading-period { color:var(--orange); }
+.section-side-note { color:var(--muted); font-size:11px; padding-bottom:4px; }
+.toolbar { display:flex; flex-wrap:wrap; gap:15px; justify-content:space-between; align-items:center; margin-bottom:24px; }
+.search-wrap { height:46px; min-width:230px; max-width:310px; flex:1; display:flex; align-items:center; gap:10px; background:#fff; border:1px solid var(--line); border-radius:8px; padding:0 12px; }
+.search-wrap:focus-within { border-color:#91a98e; box-shadow:0 0 0 3px rgba(49,91,67,.08); }
+.search-wrap svg { width:17px; height:17px; fill:none; stroke:#858b80; stroke-width:1.7; }
+.search-wrap input { border:0; outline:0; background:transparent; width:100%; min-width:0; color:var(--ink); font-size:12px; }
+.search-wrap input::placeholder { color:#a2a69e; }
+kbd { color:#a0a49c; background:#f5f6f1; border:1px solid var(--line); border-radius:4px; font-size:9px; padding:3px 5px; white-space:nowrap; }
+.filters { display:flex; flex-wrap:wrap; gap:5px; }
+.filter-btn { border:1px solid transparent; background:transparent; color:#777d73; border-radius:7px; padding:10px 13px; font-size:11px; transition:.2s; }
+.filter-btn:hover { color:var(--green); background:#eff2e9; }
+.filter-btn.active { background:var(--green); color:white; }
+.filter-btn span { font-size:9px; margin-left:3px; opacity:.65; }
+.event-grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:15px; }
+.event-card { background:var(--card); border:1px solid var(--line); border-radius:11px; padding:20px 19px 17px; min-height:222px; display:flex; flex-direction:column; box-shadow:0 2px 8px rgba(35,48,36,.015); transition:transform .2s,box-shadow .2s,border-color .2s; }
+.event-card:hover { transform:translateY(-3px); box-shadow:var(--shadow); border-color:#d9dfd3; }
+.card-top { display:flex; justify-content:space-between; align-items:center; margin-bottom:24px; }
+.category { font-size:9px; font-weight:700; letter-spacing:.7px; text-transform:uppercase; padding:6px 8px; border-radius:5px; }
+.category-coding { color:#426b8b; background:#edf4f8; }
+.category-design { color:#a76543; background:#fbf0e9; }
+.category-clubs { color:#657a42; background:#f0f4e6; }
+.event-number { color:#c0c4ba; font:500 11px "Space Grotesk",sans-serif; }
+.event-card h3 { font:600 19px/1.25 "Space Grotesk",sans-serif; letter-spacing:-.45px; margin:0 0 9px; }
+.event-date { display:flex; align-items:center; gap:7px; color:var(--muted); font-size:10px; }
+.event-date svg { width:13px; height:13px; stroke:#92988e; fill:none; stroke-width:1.6; }
+.card-bottom { margin-top:auto; padding-top:20px; display:flex; align-items:center; justify-content:space-between; gap:8px; }
+.seat-status { color:var(--muted); font-size:10px; }
+.seat-status strong { color:var(--green); font-weight:700; }
+.seat-status.full { color:#b45c49; }
+.rsvp-btn { border:1px solid var(--green); color:var(--green); background:white; padding:9px 13px; border-radius:6px; font-size:10px; font-weight:700; transition:.2s; white-space:nowrap; }
+.rsvp-btn:hover:not(:disabled) { background:var(--green); color:#fff; }
+.rsvp-btn.reserved { background:var(--lime); border-color:var(--lime); color:#34452c; }
+.rsvp-btn.reserved:hover { background:#cbe65f; border-color:#cbe65f; }
+.rsvp-btn:disabled { background:#f1f2ed; border-color:#f1f2ed; color:#a3a79e; cursor:not-allowed; }
+.empty-state { text-align:center; padding:60px 20px; background:#fff; border:1px dashed #dfe3d8; border-radius:11px; }
+.empty-icon { font-size:34px; color:#9aa58e; margin-bottom:10px; }
+.empty-state h3 { font:600 20px "Space Grotesk",sans-serif; margin-bottom:7px; }
+.empty-state p { color:var(--muted); font-size:12px; }
+.text-button { background:none; border:0; color:var(--green); font-weight:700; font-size:11px; padding:8px; }
+.text-button span { margin-left:5px; }
+.bottom-note { background:#edf1e7; border-radius:11px; padding:21px 25px; display:flex; align-items:center; gap:16px; margin-bottom:65px; position:relative; overflow:hidden; }
+.note-icon { display:grid; place-items:center; width:36px; height:36px; flex:none; border-radius:10px; background:var(--lime); color:var(--green); font-size:24px; }
+.bottom-note p { margin:0; color:var(--muted); font-size:11px; line-height:1.7; }
+.bottom-note p strong { color:var(--ink); font-size:12px; }
+.note-decoration { margin-left:auto; color:#a7b89a; font-size:35px; transform:rotate(15deg); }
+.site-footer { min-height:65px; border-top:1px solid var(--line); padding:0 5.5%; display:flex; justify-content:space-between; align-items:center; color:#999e94; font-size:10px; }
+.footer-heart { color:var(--orange); }
+button:focus-visible,.text-button:focus-visible { outline:3px solid #b8ce83; outline-offset:3px; }
+
+@media (max-width: 760px) {
+  .hero { padding:65px 0 50px; }
+  .event-grid { grid-template-columns:repeat(2,minmax(0,1fr)); }
+  .toolbar { align-items:stretch; }
+  .search-wrap { max-width:none; flex-basis:100%; }
+  .filters { width:100%; }
+  .filter-btn { flex:1; padding:10px 8px; }
+}
+@media (max-width: 480px) {
+  .site-header { height:64px; padding:0 5.5%; }
+  .header-note { font-size:10px; }
+  .container { width:89%; }
+  .hero { padding:55px 0 43px; }
+  h1 { font-size:52px; letter-spacing:-3.4px; }
+  .hero-copy { font-size:13px; max-width:340px; }
+  .section-heading { align-items:start; }
+  h2 { font-size:27px; }
+  .section-side-note { display:none; }
+  .events-section { padding-top:25px; }
+  .event-grid { grid-template-columns:1fr; gap:11px; }
+  .event-card { min-height:190px; padding:18px; }
+  .card-top { margin-bottom:18px; }
+  .card-bottom { padding-top:17px; }
+  .bottom-note { padding:17px; margin-bottom:45px; }
+  .note-decoration { font-size:27px; }
+  .site-footer { padding:0 5.5%; font-size:9px; }
+}
